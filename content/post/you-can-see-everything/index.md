@@ -27,7 +27,8 @@ image: you-can-see-everything_cover.jpg
 
 
 <div align="center">
-  <img src="you-can-see-everything_1.jpg" width="500" alt="《袒裎相見》宣傳圖" />
+  <img src="you-can-see-everything_1.jpg" width="500" alt="《袒裎相見》宣傳圖" /><br>
+  <a href="https://x.com/A24/status/2114784369466376472">© A24 on X</a>
 </div>
 
 
@@ -41,7 +42,8 @@ image: you-can-see-everything_cover.jpg
 
 
 <div align="center">
-  <img src="you-can-see-everything_2.jpg" width="500" alt="《袒裎相見》宣傳圖" />
+  <img src="you-can-see-everything_2.jpg" width="500" alt="《袒裎相見》宣傳圖" /><br>
+  <a href="https://x.com/A24/status/2114784369466376472">© A24 on X</a>
 </div>
 
 
